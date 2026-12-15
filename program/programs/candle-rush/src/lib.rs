@@ -20,7 +20,7 @@ use ephemeral_rollups_sdk::anchor::{commit, delegate, ephemeral};
 use ephemeral_rollups_sdk::cpi::DelegateConfig;
 use ephemeral_rollups_sdk::ephem::MagicIntentBundleBuilder;
 
-declare_id!("EMXMJc7ivTmkTqxQuZ7hchpa7o1gbHYWMbRrzb1EzDKP");
+declare_id!("9e9eiP2MUbQcbTKrJVTCyzCThrc5iyC9k7MuV1QSpkJk");
 
 pub const PLAYER_SEED: &[u8] = b"player";
 pub const START_CHIPS: u64 = 1_000;

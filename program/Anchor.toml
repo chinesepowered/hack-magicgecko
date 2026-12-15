@@ -6,10 +6,10 @@ resolution = true
 skip-lint = false
 
 [programs.devnet]
-candle_rush = "EMXMJc7ivTmkTqxQuZ7hchpa7o1gbHYWMbRrzb1EzDKP"
+candle_rush = "9e9eiP2MUbQcbTKrJVTCyzCThrc5iyC9k7MuV1QSpkJk"
 
 [programs.localnet]
-candle_rush = "EMXMJc7ivTmkTqxQuZ7hchpa7o1gbHYWMbRrzb1EzDKP"
+candle_rush = "9e9eiP2MUbQcbTKrJVTCyzCThrc5iyC9k7MuV1QSpkJk"
 
 [provider]
 cluster = "devnet"
