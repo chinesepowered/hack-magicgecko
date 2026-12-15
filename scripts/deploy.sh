@@ -55,11 +55,14 @@ while awk "BEGIN{exit !($BAL < $NEED_SOL)}"; do
   echo "Balance: $BAL SOL"
 done
 
-say "Building the program (cargo build-sbf)"
-cargo build-sbf --manifest-path program/programs/candle-rush/Cargo.toml --sbf-out-dir program/target/deploy
+say "Building the program (cargo build-sbf, SBPF v3)"
+# Devnet (Agave 4.x) only accepts new SBPF v3 programs (SIMD-0500 disabled v0-v2 deploys).
+# v3 needs platform-tools v1.58+; Agave 3.1.x's default v1.52 has no sbpfv3 std library.
+cargo build-sbf --tools-version "${SBF_TOOLS:-v1.58}" --arch v3 --manifest-path program/programs/candle-rush/Cargo.toml --sbf-out-dir program/target/deploy
 
 say "Deploying to devnet"
-solana program deploy program/target/deploy/candle_rush.so \
+# --use-rpc: send over HTTPS instead of the TPU/websocket client (works behind proxies).
+solana program deploy program/target/deploy/candle_rush.so --use-rpc \
   --program-id "$PROGRAM_KP" --keypair "$HOUSE_KP" --url "$RPC"
 
 say "Writing .env.local"
