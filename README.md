@@ -7,7 +7,7 @@ Thousands of small crypto coins trade outside the top 100, and most newcomers on
 | | |
 | --- | --- |
 | **Live app** | https://candle-rush-eta.vercel.app |
-| **Demo video** | _add your link_ (under 3 min) |
+| **Demo video** | https://www.youtube.com/watch?v=hHxFUd0vpko (2:30) |
 | **Built for** | CoinGecko x Superteam **Long Tail** (Consumer Apps) and MagicBlock **Solana Blitz v11** ("Play the Market: Entertainment Finance") |
 | **Network** | Solana devnet + MagicBlock devnet Ephemeral Rollup |
 | **Program** | [`9e9eiP2MUbQcbTKrJVTCyzCThrc5iyC9k7MuV1QSpkJk`](https://explorer.solana.com/address/9e9eiP2MUbQcbTKrJVTCyzCThrc5iyC9k7MuV1QSpkJk?cluster=devnet) on devnet |

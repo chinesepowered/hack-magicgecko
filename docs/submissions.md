@@ -15,7 +15,7 @@ Deadline: **Tue 15 Dec 2026, 23:59 UTC (3:59 PM Pacific)**. Submit with the **Su
 **Links**
 - Live app: https://candle-rush-eta.vercel.app
 - GitHub: https://github.com/chinesepowered/hack-magicgecko
-- Demo video (under 3 min): [YouTube or Loom link]
+- Demo video (under 3 min): https://www.youtube.com/watch?v=hHxFUd0vpko
 
 **Description**
 
@@ -49,7 +49,7 @@ The submission page showed no open event on 15 Dec, so this form may open later 
 - **Description (short):** 60-second up-or-down rounds on the live CoinGecko price of any coin, long-tail coins included. Bets and settlement run on a MagicBlock Ephemeral Rollup on Solana devnet, so play is instant and free, from a browser wallet with 0 SOL. A server co-signs real CoinGecko prices as the house, the program enforces the rules on the rollup, and progress commits back to Solana. Kapi the capybara reacts to every win and loss.
 - **Project website:** https://candle-rush-eta.vercel.app
 - **GitHub repo:** https://github.com/chinesepowered/hack-magicgecko (must be public)
-- **Pitch and demo:** [video link]
+- **Pitch and demo:** https://www.youtube.com/watch?v=hHxFUd0vpko
 - **Explorer link as integration proof:** https://explorer.solana.com/tx/4iUUt9LBoXysahhpc3zGnazudd9USS4zQMQuh8tGbX2YnipTkKdNa1PFrguc918TrY7ayaUvE7ybco5bb4Tx3VwU?cluster=devnet (`init_player` + `delegate_player` on devnet)
 - **Program address:** 9e9eiP2MUbQcbTKrJVTCyzCThrc5iyC9k7MuV1QSpkJk
 - **Relayer / app wallet:** DMxX61hKzRFnbzWMxXbie4iwm9bCM9cY7DNKE6WTSmo3 (the house key that pays first-play rent and co-signs prices)
