@@ -6,10 +6,11 @@ Thousands of small crypto coins trade outside the top 100, and most newcomers on
 
 | | |
 | --- | --- |
-| **Live app** | _add your URL_ |
+| **Live app** | https://candle-rush-eta.vercel.app |
 | **Demo video** | _add your link_ (under 3 min) |
 | **Built for** | CoinGecko x Superteam **Long Tail** (Consumer Apps) and MagicBlock **Solana Blitz v11** ("Play the Market: Entertainment Finance") |
 | **Network** | Solana devnet + MagicBlock devnet Ephemeral Rollup |
+| **Program** | [`9e9eiP2MUbQcbTKrJVTCyzCThrc5iyC9k7MuV1QSpkJk`](https://explorer.solana.com/address/9e9eiP2MUbQcbTKrJVTCyzCThrc5iyC9k7MuV1QSpkJk?cluster=devnet) on devnet |
 
 ![Picking a long-tail coin](docs/screenshots/01-pick.png)
 
@@ -20,6 +21,10 @@ Thousands of small crypto coins trade outside the top 100, and most newcomers on
 Nearly all the variety in crypto lives in the long tail: small, thinly traded coins that can jump several percent in a minute. Charts don't give people a feel for that, so most learn it the expensive way, with real money. The on-chain games that could teach it safely are walled off by wallet installs, gas fees and signing popups, and they usually only cover the biggest coins.
 
 ## Our solution
+
+| A round counting down | The result, explained |
+| --- | --- |
+| ![A 60-second round in progress](docs/screenshots/02-round.png) | ![A settled round with its plain-words explanation](docs/screenshots/03-result.png) |
 
 Candle Rush turns the long tail into a one-minute lesson you can't lose money on.
 

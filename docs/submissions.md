@@ -13,8 +13,8 @@ Deadline: **Tue 15 Dec 2026, 23:59 UTC (3:59 PM Pacific)**. Submit with the **Su
 **One-liner:** Call the next minute on any coin, and learn how wild the long tail really is, with free chips and a capybara.
 
 **Links**
-- Live app: [your URL]
-- GitHub: [your repo URL]
+- Live app: https://candle-rush-eta.vercel.app
+- GitHub: https://github.com/chinesepowered/hack-magicgecko
 - Demo video (under 3 min): [YouTube or Loom link]
 
 **Description**
@@ -47,11 +47,11 @@ The submission page showed no open event on 15 Dec, so this form may open later 
 - **Project name:** Candle Rush
 - **Categories:** Games, Consumer, DeFi
 - **Description (short):** 60-second up-or-down rounds on the live CoinGecko price of any coin, long-tail coins included. Bets and settlement run on a MagicBlock Ephemeral Rollup on Solana devnet, so play is instant and free, from a browser wallet with 0 SOL. A server co-signs real CoinGecko prices as the house, the program enforces the rules on the rollup, and progress commits back to Solana. Kapi the capybara reacts to every win and loss.
-- **Project website:** [your URL]
-- **GitHub repo:** [your repo URL] (must be public)
+- **Project website:** https://candle-rush-eta.vercel.app
+- **GitHub repo:** https://github.com/chinesepowered/hack-magicgecko (must be public)
 - **Pitch and demo:** [video link]
-- **Explorer link as integration proof:** [a `settle_round` transaction on the rollup, or the `delegate_player` transaction on devnet]
-- **Program address:** [NEXT_PUBLIC_PROGRAM_ID]
-- **Relayer / app wallet:** [NEXT_PUBLIC_HOUSE_PUBKEY] (the house key that pays first-play rent and co-signs prices)
+- **Explorer link as integration proof:** https://explorer.solana.com/tx/4iUUt9LBoXysahhpc3zGnazudd9USS4zQMQuh8tGbX2YnipTkKdNa1PFrguc918TrY7ayaUvE7ybco5bb4Tx3VwU?cluster=devnet (`init_player` + `delegate_player` on devnet)
+- **Program address:** 9e9eiP2MUbQcbTKrJVTCyzCThrc5iyC9k7MuV1QSpkJk
+- **Relayer / app wallet:** DMxX61hKzRFnbzWMxXbie4iwm9bCM9cY7DNKE6WTSmo3 (the house key that pays first-play rent and co-signs prices)
 - **Additional information:**
   Candle Rush uses Ephemeral Rollups for the time-sensitive part of the game. `open_round`, `settle_round` and `refill` all run on the rollup with a 0-SOL fee payer, and the program's clock enforces the 60-second round. `save_progress` uses `commit` and `cash_out` uses `commit_and_undelegate` to move state back to Solana. It's tested end to end on MagicSVM (delegate, open, early-settle rejection, win, stale price, tie refund, refill, save, cash out). It's also entered in CoinGecko's Long Tail hackathon, which the Blitz page allows.
