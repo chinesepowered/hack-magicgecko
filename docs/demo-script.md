@@ -2,7 +2,7 @@
 
 Target length: about 2:40 (limit is 3:00). About 326 words of narration at a relaxed pace.
 
-The video is recorded automatically by `video/`: ElevenLabs reads each scene, Playwright plays the live app while it talks, and ffmpeg mixes them. The narration below is the same text as `video/scenes.json`. Edit that file to change what is said, then re-run `npm run video`.
+The video is recorded automatically by `video/`: a text-to-speech voice reads each scene, Playwright plays the live app while it talks, and ffmpeg mixes them. The narration below is the same text as `video/scenes.json`. Edit that file to change what is said, then re-run `npm run video`.
 
 Record it against the **deployed app with a real CoinGecko key**, never against the e2e stub, because the hackathon disqualifies fabricated prices.
 
