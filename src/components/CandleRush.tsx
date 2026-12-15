@@ -283,8 +283,9 @@ export default function CandleRush() {
   const livePrice = quote?.usd ?? coin?.price ?? null;
   const roundMove = round && livePrice ? ((livePrice - round.entryPrice) / round.entryPrice) * 100 : null;
   const winning =
-    round && livePrice != null
-      ? livePrice === round.entryPrice
+    round && livePrice != null && roundMove != null
+      ? // Entry comes back from the 1e12-scaled on-chain price, so tiny float differences count as flat.
+        Math.abs(roundMove) < 0.0005
         ? null
         : (livePrice > round.entryPrice) === (round.direction === DIR_UP)
       : null;
