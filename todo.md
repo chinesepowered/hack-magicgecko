@@ -16,7 +16,8 @@ Everything that needs your machine, your accounts or your hands, in order. The c
 ## 2. Deploy the program to devnet (about 10 min)
 
 ```bash
-cd candle-rush
+git clone https://github.com/chinesepowered/hack-magicgecko
+cd hack-magicgecko
 ./scripts/deploy.sh
 ```
 
@@ -78,6 +79,8 @@ Watch it once, then upload to YouTube (Unlisted) or Loom, and check the link ope
 Don't put the ElevenLabs key in any file in the repo.
 
 ## 7. Submit to Long Tail, Consumer Apps (by 3:59 PM Pacific)
+
+The repo is private right now, and Long Tail requires a public one. Make it public on GitHub (Settings, General, Change visibility) once you've checked that no key files are in it.
 
 Use the **Submit Now** button on https://superteam.fun/earn/listing/long-tail-consumer-apps-with-coingecko-data/ (needs a Superteam Earn account). Draft text: `docs/submissions.md`. Links needed: live app, public GitHub repo, video. Enter Consumer Apps only.
 

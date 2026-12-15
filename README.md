@@ -62,7 +62,7 @@ Solana devnet  <-- commit (Save progress) --  MagicBlock Ephemeral Rollup
 You need Node 20+, Rust, and the Solana CLI (Agave 3.1.x).
 
 ```bash
-git clone <this repo> && cd candle-rush
+git clone https://github.com/chinesepowered/hack-magicgecko && cd hack-magicgecko
 npm ci
 ./scripts/deploy.sh        # makes keys, funds the house on devnet, builds and deploys the program, writes .env.local
 # add your CoinGecko key to .env.local: COINGECKO_API_KEY=...
