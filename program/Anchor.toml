@@ -1,0 +1,19 @@
+[toolchain]
+anchor_version = "1.0.2"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.devnet]
+candle_rush = "EMXMJc7ivTmkTqxQuZ7hchpa7o1gbHYWMbRrzb1EzDKP"
+
+[programs.localnet]
+candle_rush = "EMXMJc7ivTmkTqxQuZ7hchpa7o1gbHYWMbRrzb1EzDKP"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "cargo +stable test --manifest-path tests-magicsvm-rs/Cargo.toml"
