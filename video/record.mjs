@@ -72,6 +72,8 @@ await page.waitForFunction(() => !document.querySelector(".banner.info"), null, 
 await sleep(800);
 
 for (const s of scenes) {
+  // The round lasts 60 s or more: hold the result narration until the result card is on screen.
+  if (s.action === "result") await page.locator(".result").waitFor({ timeout: 240_000 });
   const start = (Date.now() - t0) / 1000;
   timeline.push({ id: s.id, start });
   const minMs = (durations[s.id] ?? 5) * 1000 + 500;
