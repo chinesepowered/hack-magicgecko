@@ -1,0 +1,16 @@
+{
+  "name": "candle-rush-demo-video",
+  "private": true,
+  "type": "module",
+  "description": "Records the Candle Rush demo video: ElevenLabs narration + Playwright screen recording + ffmpeg mix.",
+  "scripts": {
+    "setup": "npm install && npx playwright install chromium",
+    "voice": "node make-voice.mjs",
+    "record": "node record.mjs",
+    "mix": "node mix.mjs",
+    "video": "node make-voice.mjs && node record.mjs && node mix.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}

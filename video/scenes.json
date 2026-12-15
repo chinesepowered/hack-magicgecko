@@ -1,0 +1,55 @@
+{
+  "_note": "Narration for the Candle Rush demo (about 2:40). Each scene's audio starts when record.mjs reaches that scene. Edit the text freely, then re-run `npm run video`.",
+  "scenes": [
+    {
+      "id": "01-intro",
+      "action": "home",
+      "text": "Hi! This is Candle Rush. There are thousands of small crypto coins out there, and most people have no idea how wildly they move. Candle Rush lets you feel it, in sixty-second rounds, with free play chips instead of real money."
+    },
+    {
+      "id": "02-longtail",
+      "action": "browse",
+      "text": "Every coin here comes live from the CoinGecko API. The long tail tab lists coins ranked two hundred to over a thousand by market cap. You can also search any coin, or check what's trending."
+    },
+    {
+      "id": "03-surprise",
+      "action": "surprise",
+      "text": "Feeling lucky? Tap surprise me, and Kapi, our capybara, picks a random long-tail coin. You get its price, rank, market cap, volume, and a twenty-four hour chart, all from CoinGecko."
+    },
+    {
+      "id": "04-bet",
+      "action": "bet-up",
+      "text": "Now I make my call. I think it goes up in the next sixty seconds, so I stake one hundred chips on up."
+    },
+    {
+      "id": "05-er",
+      "action": "wait",
+      "text": "That bet just ran on a MagicBlock Ephemeral Rollup on Solana devnet. It confirmed almost instantly, and it cost nothing. My browser holds a burner wallet with zero SOL, so there's no wallet popup and no gas."
+    },
+    {
+      "id": "06-house",
+      "action": "wait",
+      "text": "To keep it fair, our server fetches the price from CoinGecko and co-signs it on chain as the house, together with CoinGecko's own timestamp. The program checks the round lasted a full minute, and settles only on a newer price."
+    },
+    {
+      "id": "07-kapi",
+      "action": "wait",
+      "text": "While we wait, Kapi gets a little nervous. Kapi relaxes in a hot spring when you win, and falls in with a splash when you lose."
+    },
+    {
+      "id": "08-result",
+      "action": "result",
+      "text": "And there's the result! The round settled on the rollup, my chips updated, and Candle Rush explains what just happened: how far the coin moved, how small it is, and how thinly it trades. That's the part I love. Every round teaches you something about the long tail."
+    },
+    {
+      "id": "09-chain",
+      "action": "chain",
+      "text": "Every bet and settlement is a real transaction you can open in the Solana explorer. Save progress commits your stats from the rollup back to Solana devnet."
+    },
+    {
+      "id": "10-outro",
+      "action": "outro",
+      "text": "Candle Rush. Live CoinGecko data, instant rounds on MagicBlock, and a capybara who believes in you. Thanks for watching!"
+    }
+  ]
+}
