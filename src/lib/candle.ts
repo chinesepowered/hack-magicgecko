@@ -87,8 +87,14 @@ export function decodeCoinId(bytes: Uint8Array): string {
 /** USD price -> program integer (1e12 scale). Uses string math to avoid float drift. */
 export function toScaledPrice(usd: number): bigint {
   if (!Number.isFinite(usd) || usd <= 0) throw new Error(`Bad price ${usd}`);
-  const [intPart, fracPart = ""] = usd.toFixed(12).split(".");
-  const scaled = BigInt(intPart) * 1_000_000_000_000n + BigInt((fracPart + "000000000000").slice(0, 12));
+  // Shortest decimal form of the double ("65432.1", "6.343e-7"), then shift the point by hand.
+  const [mant, expStr = "0"] = String(usd).toLowerCase().split("e");
+  const [ip, fp = ""] = mant.split(".");
+  const shift = Number(expStr) + 12; // decimal places to move right
+  const digits = ip + fp;
+  const point = ip.length + shift;
+  const whole = point <= 0 ? "0" : (digits + "0".repeat(Math.max(0, point - digits.length))).slice(0, point);
+  const scaled = BigInt(whole || "0");
   if (scaled <= 0n) throw new Error(`Price too small to represent: ${usd}`);
   if (scaled > 18_446_744_073_709_551_615n) throw new Error(`Price too large: ${usd}`);
   return scaled;

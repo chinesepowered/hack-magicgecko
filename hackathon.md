@@ -188,3 +188,11 @@ Concept: 60-second up-or-down rounds on any CoinGecko-tracked coin's live price,
   - **One project per track**: enter Candle Rush in Consumer only, not also in Trading.
   - **Seeker track** needs a native Android app, so it does not fit a browser game.
   - A deck is optional (put it in the repo if made). A tweet is not listed as required (form fields unconfirmed).
+
+### What was built (15 Dec), against the gaps above
+- **Usefulness / "understand"**: every result card explains the minute in plain words (how far the coin moved, its rank and size, how thinly it trades, its 24h swing). The submission frames Candle Rush as a no-money way to learn how the long tail moves.
+- **Real prices only**: entry and exit come from `/simple/price` with CoinGecko's `last_updated_at`; settle requires a newer quote, and the program refunds as a tie if none comes in 3 minutes. No simulated prices in the app or the demo.
+- **Attribution**: "Data by CoinGecko API", linked, under every block of CoinGecko data. It uses a small gecko mark, not CoinGecko's official logo file; swap in the official logo from the attribution guide if time allows.
+- **Onchain proof for Blitz**: custom program, delegate on devnet, open/settle/refill on the rollup, save progress commits to devnet. Program and house addresses go in the Blitz form.
+- **Not done**: VRF and an SPL chip token or collectible (Blitz "assets you own" angle). Both are possible stretch work during Blitz week.
+- Status, setup and the remaining steps: `todo.md`. Submission drafts: `docs/submissions.md`.
